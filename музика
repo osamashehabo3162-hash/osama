@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MyMusic — музыка для души 🎵</title>
+  <style>
+    body {
+      font-family: "Arial", sans-serif;
+      background: linear-gradient(to bottom right, #111, #222);
+      color: white;
+      margin: 0;
+      padding: 0;
+    }
+    header {
+      text-align: center;
+      padding: 40px 10px;
+      background: #000;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.5);
+    }
+    header h1 {
+      font-size: 2.5em;
+      color: #1db954;
+      margin-bottom: 10px;
+    }
+    header p {
+      color: #aaa;
+    }
+    .container {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+      gap: 20px;
+      padding: 30px;
+    }
+    .track {
+      background: #181818;
+      border-radius: 10px;
+      text-align: center;
+      padding: 15px;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.4);
+      transition: transform 0.3s;
+    }
+    .track:hover {
+      transform: scale(1.05);
+    }
+    .track img {
+      width: 100%;
+      border-radius: 10px;
+    }
+    .track h3 {
+      margin: 10px 0 5px;
+    }
+    audio {
+      width: 100%;
+      margin-top: 10px;
+    }
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: #000;
+      color: #777;
+      margin-top: 30px;
+    }
+    footer a {
+      color: #1db954;
+      text-decoration: none;
+    }
+    footer a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>MyMusic 🎧</h1>
+  <p>Наслаждайся лучшими треками и ритмом жизни</p>
+</header>
+
+<div class="container">
+  <div class="track">
+    <img src="https://i.imgur.com/U5oU6ZQ.jpg" alt="Track 1">
+    <h3>Summer Vibes</h3>
+    <p>Автор: DJ Wave</p>
+    <audio controls>
+      <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3" type="audio/mpeg">
+      Ваш браузер не поддерживает аудио.
+    </audio>
+  </div>
+
+  <div class="track">
+    <img src="https://i.imgur.com/V2ZbEel.jpg" alt="Track 2">
+    <h3>Night Drive</h3>
+    <p>Автор: SynthStar</p>
+    <audio controls>
+      <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-2.mp3" type="audio/mpeg">
+    </audio>
+  </div>
+
+  <div class="track">
+    <img src="https://i.imgur.com/b1pQp4z.jpg" alt="Track 3">
+    <h3>Dreamscape</h3>
+    <p>Автор: Nova</p>
+    <audio controls>
+      <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-3.mp3" type="audio/mpeg">
+    </audio>
+  </div>
+</div>
+
+<footer>
+  <p>© 2025 MyMusic | <a href="mailto:info@mymusic.ru">Связаться с нами</a></p>
+</footer>
+
+</body>
+</html>
